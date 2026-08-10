@@ -1,0 +1,14 @@
+# Environment & OS files
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary & Uploaded files (keep structure if needed)
+uploads/*
+!uploads/.gitkeep
